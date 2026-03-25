@@ -4,6 +4,7 @@ import "./index.css";
 
 const HomeScreen = () => {
   const [userInfo, setUserInfo] = useState([]);
+  const [copyUserInfo, setCopy] = useState([]);
   useEffect(() => {
     const fetchUserData = async () => {
       const response = await fetch(
@@ -11,12 +12,13 @@ const HomeScreen = () => {
       );
       const fetchData = await response.json();
       setUserInfo(fetchData);
+      setCopy(fetchData);
     };
     fetchUserData();
   }, []);
 
   const onChangeInput = (e) => {
-    const result = userInfo.filter(
+    const result = copyUserInfo.filter(
       (each) =>
         each.name.toLowerCase().includes(e.target.value.toLowerCase()) ||
         each.email.toLowerCase().includes(e.target.value.toLowerCase()),
