@@ -1,0 +1,15 @@
+p {
+  color: black;
+  font-family: "Robotto";
+  font-weight: 600;
+}
+.detailsUser {
+  padding: 20px;
+}
+button {
+  background-color: antiquewhite;
+  color: brown;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  margin-right: 5px;
+}

@@ -1,0 +1,47 @@
+button {
+  background-color: antiquewhite;
+  color: brown;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  margin-right: 5px;
+}
+p {
+  color: black;
+  font-family: "Robotto";
+  font-weight: 600;
+}
+
+.bg-Container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sorting {
+  margin-left: 10%;
+  align-self: flex-start;
+}
+
+.list-Container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
+
+.inputContainer {
+  width: 80vw;
+}
+.inputEl {
+  width: 60vw;
+  align-self: flex-start;
+}
+
+.eachCardUser {
+  padding: 5px;
+  margin: 5px;
+  box-shadow: 2px 2px 2px 2px grey;
+  width: 200px;
+  text-align: center;
+}
